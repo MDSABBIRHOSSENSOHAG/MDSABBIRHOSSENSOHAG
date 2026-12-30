@@ -88,19 +88,19 @@ Hi there! I'm **MD Sabbir Hossen Sohag**, a Territory Officer at **Robi Axiata P
 
 <p align="center">You are ❌, my bot is ⭕. Click any 🟨 square to make your move. GitHub opens a ready made issue, just press <b>Create</b> and the board updates here in about 30 seconds.</p>
 
-<!-- TTT_STATE:.........:0:0:0:0 -->
+<!-- TTT_STATE:O...X....:0:0:0:0 -->
 <!-- TTT_BOARD_START -->
-<p align="center"><b>No one has played yet. Make the first move!</b></p>
+<p align="center"><b>@MDSABBIRHOSSENSOHAG played square 5, my bot answered with square 1. Your move!</b></p>
 
 <table align="center">
   <tr>
-    <td align="center"><a href="https://github.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/issues/new?title=ttt%7C1&body=Just%20press%20**Create**%20(or%20**Submit%20new%20issue**).%20No%20need%20to%20write%20anything.%0A%0AThe%20board%20on%20the%20profile%20updates%20in%20about%2030%20seconds."><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f7e8.svg" width="56" alt="Play square 1" /></a></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/2b55.svg" width="56" alt="O" /></td>
     <td align="center"><a href="https://github.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/issues/new?title=ttt%7C2&body=Just%20press%20**Create**%20(or%20**Submit%20new%20issue**).%20No%20need%20to%20write%20anything.%0A%0AThe%20board%20on%20the%20profile%20updates%20in%20about%2030%20seconds."><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f7e8.svg" width="56" alt="Play square 2" /></a></td>
     <td align="center"><a href="https://github.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/issues/new?title=ttt%7C3&body=Just%20press%20**Create**%20(or%20**Submit%20new%20issue**).%20No%20need%20to%20write%20anything.%0A%0AThe%20board%20on%20the%20profile%20updates%20in%20about%2030%20seconds."><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f7e8.svg" width="56" alt="Play square 3" /></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/issues/new?title=ttt%7C4&body=Just%20press%20**Create**%20(or%20**Submit%20new%20issue**).%20No%20need%20to%20write%20anything.%0A%0AThe%20board%20on%20the%20profile%20updates%20in%20about%2030%20seconds."><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f7e8.svg" width="56" alt="Play square 4" /></a></td>
-    <td align="center"><a href="https://github.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/issues/new?title=ttt%7C5&body=Just%20press%20**Create**%20(or%20**Submit%20new%20issue**).%20No%20need%20to%20write%20anything.%0A%0AThe%20board%20on%20the%20profile%20updates%20in%20about%2030%20seconds."><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f7e8.svg" width="56" alt="Play square 5" /></a></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/274c.svg" width="56" alt="X" /></td>
     <td align="center"><a href="https://github.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/issues/new?title=ttt%7C6&body=Just%20press%20**Create**%20(or%20**Submit%20new%20issue**).%20No%20need%20to%20write%20anything.%0A%0AThe%20board%20on%20the%20profile%20updates%20in%20about%2030%20seconds."><img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f7e8.svg" width="56" alt="Play square 6" /></a></td>
   </tr>
   <tr>
