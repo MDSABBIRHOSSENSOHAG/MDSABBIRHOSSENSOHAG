@@ -29,8 +29,8 @@
 Hi there! I'm **MD Sabbir Hossen Sohag**, a Territory Officer at **Robi Axiata PLC**. I work on the ground with distributors, retailers and field teams, turning daily targets into steady results.
 
 * 🏪 I run two distribution houses with **600+ active retailers**
-* 👥 I lead a field team of **19** in Patuakhali, Barishal
-* 🎯 I plan SIM activation and recharge targets and track results every day
+* 👥 I lead a field team in Patuakhali, Barishal
+* 🎯 I plan SIM activation and recharge targets
 * 📦 I keep learning supply chain and data through CSCMP, Unilever and Fractal Analytics
 * 🌍 Aspire Leaders Program 2025 alumni
 
@@ -40,10 +40,9 @@ Hi there! I'm **MD Sabbir Hossen Sohag**, a Territory Officer at **Robi Axiata P
 
 <table align="center">
   <tr>
-    <td align="center" width="170"><h2>600+</h2>active retailers</td>
-    <td align="center" width="170"><h2>19</h2>field team members</td>
-    <td align="center" width="170"><h2>109%</h2>SIM activation target</td>
-    <td align="center" width="170"><h2>116%</h2>active outlet target</td>
+    <td align="center" width="200"><h2>600+</h2>active retailers</td>
+    <td align="center" width="200"><h2>109%</h2>SIM activation target</td>
+    <td align="center" width="200"><h2>116%</h2>active outlet target</td>
   </tr>
 </table>
 <p align="center"><sub>Robi Axiata PLC, Patuakhali, July and August 2026</sub></p>
