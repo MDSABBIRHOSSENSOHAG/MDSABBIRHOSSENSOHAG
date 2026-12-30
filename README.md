@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://mdsabbirhossensohag.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=22&duration=3200&pause=900&color=FFF200&center=true&vCenter=true&width=640&lines=Territory+Officer+at+Robi+Axiata+PLC;Sales+%26+Distribution+in+Barishal%2C+Bangladesh;Learning+Supply+Chain+and+Generative+AI;Building+small+AI+tools+with+Python" alt="Territory Officer at Robi Axiata PLC" />
+    <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=22&duration=3200&pause=900&color=FFF200&center=true&vCenter=true&width=640&lines=Territory+Officer+at+Robi+Axiata+PLC;Sales+%26+Distribution+in+Barishal%2C+Bangladesh" alt="Territory Officer at Robi Axiata PLC" />
   </a>
 </p>
 
@@ -32,7 +32,6 @@ Hi there! I'm **MD Sabbir Hossen Sohag**, a Territory Officer at **Robi Axiata P
 * 👥 I lead a field team of **19** in Patuakhali, Barishal
 * 🎯 I plan SIM activation and recharge targets and track results every day
 * 📦 I keep learning supply chain and data through CSCMP, Unilever and Fractal Analytics
-* 🤖 I build small AI tools with Python and Claude
 * 🌍 Aspire Leaders Program 2025 alumni
 
 <br clear="right" />
