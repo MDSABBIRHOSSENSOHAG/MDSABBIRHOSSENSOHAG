@@ -1,0 +1,40 @@
+name: Tic Tac Toe
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: tictactoe
+  cancel-in-progress: false
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get the latest README
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Play the move
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const game = require('./.github/scripts/ttt.js');
+            await game.run({ github, context });
+
+      - name: Save the board
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Tic tac toe move"
+          git push
