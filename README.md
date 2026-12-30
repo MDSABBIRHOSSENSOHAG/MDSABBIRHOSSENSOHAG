@@ -194,7 +194,7 @@ Worked with a third party agency using ClickUp to resolve client issues on wareh
       Finds mobile offers in Bangladesh, then checks each one against its own web page. One AI agent finds the offers, a second one checks them, and plain Python writes the report.
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Claude_Agent_SDK-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Agent SDK" />
+      <img src="https://img.shields.io/badge/AI_Agents-1C244A?style=flat-square" alt="AI Agents" />
     </td>
     <td width="50%" valign="top">
       <h3>📱 <a href="https://chhabbish.netlify.app">Chhabbish ছাব্বিশ</a></h3>
@@ -235,7 +235,6 @@ Worked with a third party agency using ClickUp to resolve client issues on wareh
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Generative_AI-FFF200?style=for-the-badge&logo=openai&logoColor=1C244A" alt="Generative AI" />
   <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logoColor=white" alt="Microsoft Excel" />
   <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logoColor=white" alt="PowerPoint" />
