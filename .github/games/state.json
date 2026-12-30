@@ -8,12 +8,12 @@
     "status": "No one has played yet. Make the first move!"
   },
   "c4": {
-    "board": "..........................................",
+    "board": "...............................O......X...",
     "played": 0,
     "you": 0,
     "bot": 0,
     "draws": 0,
-    "status": "Drop the first disc!"
+    "status": "@MDSABBIRHOSSENSOHAG dropped in column 4, my bot answered in column 4. Your move!"
   },
   "rps": {
     "you": 0,
@@ -40,5 +40,7 @@
     "status": "Pull the lever and try your luck!"
   },
   "players": {},
-  "feed": []
+  "feed": [
+    "🔴 @MDSABBIRHOSSENSOHAG dropped a disc in column 4"
+  ]
 }
