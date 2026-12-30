@@ -4,6 +4,14 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/output/github-snake-dark.svg" alt="Snake eating my contributions" />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://mdsabbirhossensohag.github.io/">
     <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=22&duration=3200&pause=900&color=FFF200&center=true&vCenter=true&width=640&lines=Territory+Officer+at+Robi+Axiata+PLC;Sales+%26+Distribution+in+Barishal%2C+Bangladesh" alt="Territory Officer at Robi Axiata PLC" />
   </a>
@@ -166,14 +174,6 @@ class SabbirHossen:
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=MDSABBIRHOSSENSOHAG&theme=tokyonight&background=1C244A&ring=FFF200&fire=FFF200&currStreakLabel=FFF200&hide_border=true" alt="GitHub streak" />
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MDSABBIRHOSSENSOHAG&theme=tokyonight" alt="Languages" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/MDSABBIRHOSSENSOHAG/MDSABBIRHOSSENSOHAG/output/github-snake-dark.svg" alt="Snake eating my contributions" />
-  </picture>
 </p>
 
 ## 🤝 Connect with me
