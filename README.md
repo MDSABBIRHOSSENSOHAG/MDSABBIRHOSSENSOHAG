@@ -47,21 +47,25 @@ Hi there! I'm **MD Sabbir Hossen Sohag**, a Territory Officer at **Robi Axiata P
 ## 🕹️ Player card
 
 ```text
-╔════════════════════════════════════════════════╗
-║  PLAYER 1   SABBIR HOSSEN                      ║
-║  CLASS      TERRITORY OFFICER                  ║
-║  GUILD      ROBI AXIATA PLC                    ║
-║  BASE       BARISHAL, BANGLADESH               ║
-║  LANGUAGES  BANGLA, ENGLISH                    ║
-╠════════════════════════════════════════════════╣
-║  SALES & DISTRIBUTION     ██████████  MAX      ║
-║  DISTRIBUTOR MANAGEMENT   █████████░           ║
-║  TEAM LEADERSHIP          █████████░           ║
-║  TARGET PLANNING          █████████░           ║
-║  SUPPLY CHAIN             ████████░░           ║
-║  DATA REPORTING           ████████░░           ║
-║  GENERATIVE AI            ███████░░░  LEVELING ║
-╚════════════════════════════════════════════════╝
+╔══ PLAYER 1 ══════════════════════════════════
+║
+║   NAME        SABBIR HOSSEN
+║   CLASS       TERRITORY OFFICER
+║   GUILD       ROBI AXIATA PLC
+║   BASE        BARISHAL, BANGLADESH
+║   LANGUAGES   BANGLA, ENGLISH
+║
+╠══ SKILLS ════════════════════════════════════
+║
+║   SALES & DISTRIBUTION     LV 10   ██████████
+║   DISTRIBUTOR MANAGEMENT   LV 9    █████████
+║   TEAM LEADERSHIP          LV 9    █████████
+║   TARGET PLANNING          LV 9    █████████
+║   SUPPLY CHAIN             LV 8    ████████
+║   DATA REPORTING           LV 8    ████████
+║   GENERATIVE AI            LV 7    ███████
+║
+╚══ STATUS: ONLINE, LEVELING UP ═══════════════
 ```
 
 ## 🏆 Achievements unlocked
