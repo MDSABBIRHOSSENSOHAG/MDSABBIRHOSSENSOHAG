@@ -1,0 +1,44 @@
+{
+  "ttt": {
+    "board": ".........",
+    "played": 0,
+    "you": 0,
+    "bot": 0,
+    "draws": 0,
+    "status": "No one has played yet. Make the first move!"
+  },
+  "c4": {
+    "board": "..........................................",
+    "played": 0,
+    "you": 0,
+    "bot": 0,
+    "draws": 0,
+    "status": "Drop the first disc!"
+  },
+  "rps": {
+    "you": 0,
+    "bot": 0,
+    "ties": 0,
+    "status": "Pick rock, paper or scissors."
+  },
+  "hol": {
+    "card": 7,
+    "suit": "H",
+    "streak": 0,
+    "best": 0,
+    "bestBy": "",
+    "status": "Will the next card be higher or lower?"
+  },
+  "slot": {
+    "reels": [
+      "1f352",
+      "1f48e",
+      "1f514"
+    ],
+    "spins": 0,
+    "jackpots": 0,
+    "status": "Pull the lever and try your luck!"
+  },
+  "players": {},
+  "feed": []
+}
